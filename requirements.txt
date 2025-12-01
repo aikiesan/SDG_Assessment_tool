@@ -1,13 +1,91 @@
-Flask==2.3.3
-Flask-SQLAlchemy==3.1.1
-Flask-Migrate==4.0.5
-Flask-WTF==1.2.1
-Flask-Login==0.6.3
-Flask-Mail==0.9.1
-itsdangerous==2.1.2
-psycopg2-binary==2.9.9
-email-validator==2.1.0
-python-dotenv==1.0.0
-Werkzeug==2.3.7
-gunicorn==21.2.0
-pytest==7.4.2
+# ==================================================
+# SDG Assessment Tool - Python Dependencies
+# ==================================================
+# Project: UN Sustainable Development Goals Assessment Tool
+# Compatible with: Python 3.8+
+# Last Updated: 2025-12-01
+# ==================================================
+
+# Core Web Framework
+Flask==2.3.3                    # Web application framework
+Werkzeug==2.3.7                 # WSGI utility library (Flask dependency)
+
+# Database & ORM
+Flask-SQLAlchemy==3.1.1         # SQLAlchemy integration for Flask
+Flask-Migrate==4.0.5            # Database migration tool using Alembic
+psycopg2-binary==2.9.9          # PostgreSQL adapter (production database)
+
+# Authentication & Security
+Flask-Login==0.6.3              # User session management
+Flask-WTF==1.2.1                # WTForms integration (CSRF protection, form validation)
+itsdangerous==2.1.2             # Cryptographic signing (sessions, tokens)
+
+# Email & Communication
+Flask-Mail==0.9.1               # Email sending support
+email-validator==2.1.0          # Email address validation
+
+# Configuration & Environment
+python-dotenv==1.0.0            # Environment variable management from .env files
+
+# Production Server
+gunicorn==21.2.0                # WSGI HTTP server for production deployment
+
+# Testing & Development
+pytest==7.4.2                   # Testing framework
+
+# ==================================================
+# Optional Dependencies (for additional features)
+# ==================================================
+# Uncomment as needed:
+#
+# PDF Export:
+# reportlab==4.0.7              # PDF generation library
+# weasyprint==60.1              # HTML to PDF converter
+#
+# Excel Export:
+# openpyxl==3.1.2               # Excel file operations
+# xlsxwriter==3.1.9             # Excel file writing
+#
+# Data Visualization:
+# matplotlib==3.8.2             # Chart generation
+# pillow==10.1.0                # Image processing
+#
+# API Documentation:
+# flask-restful==0.3.10         # REST API framework
+# flask-swagger-ui==4.11.1      # Swagger UI integration
+#
+# Monitoring & Logging:
+# flask-cors==4.0.0             # CORS support for API
+# python-json-logger==2.0.7     # JSON logging format
+
+# ==================================================
+# Development Dependencies (not needed in production)
+# ==================================================
+# pytest-cov==4.1.0             # Test coverage reporting
+# pytest-flask==1.3.0           # Flask testing utilities
+# black==23.12.1                # Code formatter
+# flake8==7.0.0                 # Code linting
+# mypy==1.8.0                   # Static type checking
+
+# ==================================================
+# Database Alternatives
+# ==================================================
+# For MySQL/MariaDB instead of PostgreSQL:
+# mysqlclient==2.2.1
+# PyMySQL==1.1.0
+#
+# For Microsoft SQL Server:
+# pyodbc==5.0.1
+# pymssql==2.2.11
+
+# ==================================================
+# Installation Instructions
+# ==================================================
+# Development: pip install -r requirements.txt
+# Production:  pip install -r requirements.txt --no-dev
+#
+# Virtual Environment Setup:
+# python -m venv venv
+# source venv/bin/activate  (Linux/Mac)
+# venv\Scripts\activate     (Windows)
+# pip install -r requirements.txt
